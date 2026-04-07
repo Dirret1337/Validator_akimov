@@ -1,9 +1,12 @@
 ﻿namespace Validator_akimov
 {
+    /// <summary>
+    /// by ryzenvpn/akimov: часть класса Form1, созданная дизайнером WinForms для хранения элементов интерфейса.
+    /// </summary>
     partial class Form1
     {
-        // by ryzenvpn/akimov: этот файл хранит элементы интерфейса формы и привязку кнопок к обработчикам.
         /// <summary>
+        /// by ryzenvpn/akimov: контейнер хранит компоненты формы, чтобы их можно было корректно освободить при закрытии.
         /// Обязательная переменная конструктора.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
@@ -96,9 +99,24 @@
 
         #endregion
 
+        /// <summary>
+        /// by ryzenvpn/akimov: кнопка запускает получение ФИО из API.
+        /// </summary>
         private System.Windows.Forms.Button buttonGet;
+
+        /// <summary>
+        /// by ryzenvpn/akimov: кнопка запускает проверку ФИО и запись результата в Word-документ.
+        /// </summary>
         private System.Windows.Forms.Button buttonWrite;
+
+        /// <summary>
+        /// by ryzenvpn/akimov: метка отображает ФИО, полученное от сервиса.
+        /// </summary>
         private System.Windows.Forms.Label labelFIO;
+
+        /// <summary>
+        /// by ryzenvpn/akimov: метка отображает текстовый итог проверки ФИО для пользователя.
+        /// </summary>
         private System.Windows.Forms.Label labelResult;
     }
 }

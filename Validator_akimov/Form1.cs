@@ -12,21 +12,30 @@ using Validator_akimov;
 
 namespace Validator_akimov
 {
+    /// <summary>
+    /// by ryzenvpn/akimov: главная форма приложения, через которую пользователь получает ФИО, проверяет его и записывает результат в документ.
+    /// </summary>
     public partial class Form1 : Form
     {
-        // by ryzenvpn/akimov: инициализирует компоненты главной формы.
+        /// <summary>
+        /// by ryzenvpn/akimov: создает форму и инициализирует все элементы интерфейса из Form1.Designer.cs.
+        /// </summary>
         public Form1()
         {
             InitializeComponent();
         }
 
-        // by ryzenvpn/akimov: обработчик загрузки формы, сейчас дополнительная логика не требуется.
+        /// <summary>
+        /// by ryzenvpn/akimov: обработчик загрузки формы, оставлен для возможной логики при старте окна.
+        /// </summary>
         private void Form1_Load(object sender, EventArgs e)
         {
 
         }
 
-        // by ryzenvpn/akimov: получает ФИО из API и показывает ошибку, если данные не пришли.
+        /// <summary>
+        /// by ryzenvpn/akimov: получает ФИО из локального API, выводит его на форму и показывает ошибку при неудачном запросе.
+        /// </summary>
         private void buttonGet_Click(object sender, EventArgs e)
         {
 
@@ -39,7 +48,9 @@ namespace Validator_akimov
             }
         }
 
-        // by ryzenvpn/akimov: проверяет полученное ФИО и записывает результат проверки в Word-документ.
+        /// <summary>
+        /// by ryzenvpn/akimov: проверяет, что ФИО заполнено и состоит только из русских букв и пробелов, затем сохраняет итог проверки в Word.
+        /// </summary>
         private void buttonWrite_Click(object sender, EventArgs e)
         {
             if (labelFIO.Text == null || labelFIO.Text.Length == 0 || labelFIO.Text == "" || labelFIO.Text == " ")

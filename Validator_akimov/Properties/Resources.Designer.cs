@@ -13,27 +13,36 @@ namespace Validator_akimov.Properties {
     
     
     /// <summary>
-    ///   Класс ресурса со строгой типизацией для поиска локализованных строк и т.д.
+    ///   by ryzenvpn/akimov: класс ресурса со строгой типизацией для поиска локализованных строк и т.д.
     /// </summary>
     // Этот класс создан автоматически классом StronglyTypedResourceBuilder
     // с помощью такого средства, как ResGen или Visual Studio.
     // Чтобы добавить или удалить член, измените файл .ResX и снова запустите ResGen
     // с параметром /str или перестройте свой проект VS.
-    // by ryzenvpn/akimov: класс предоставляет доступ к ресурсам приложения через типизированные свойства.
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     internal class Resources {
         
+        /// <summary>
+        /// by ryzenvpn/akimov: кэширует менеджер ресурсов, чтобы не создавать его при каждом обращении.
+        /// </summary>
         private static global::System.Resources.ResourceManager resourceMan;
         
+        /// <summary>
+        /// by ryzenvpn/akimov: хранит культуру интерфейса, если для ресурсов нужно использовать конкретную локализацию.
+        /// </summary>
         private static global::System.Globalization.CultureInfo resourceCulture;
         
+        /// <summary>
+        /// by ryzenvpn/akimov: закрытый конструктор не дает создавать объект ресурсов вручную.
+        /// </summary>
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
         internal Resources() {
         }
         
         /// <summary>
+        ///   by ryzenvpn/akimov: возвращает ResourceManager для доступа к ресурсам проекта.
         ///   Возвращает кэшированный экземпляр ResourceManager, использованный этим классом.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
@@ -48,6 +57,7 @@ namespace Validator_akimov.Properties {
         }
         
         /// <summary>
+        ///   by ryzenvpn/akimov: задает или возвращает культуру, которая используется при чтении ресурсов.
         ///   Перезаписывает свойство CurrentUICulture текущего потока для всех
         ///   обращений к ресурсу с помощью этого класса ресурса со строгой типизацией.
         /// </summary>

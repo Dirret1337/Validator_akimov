@@ -6,10 +6,19 @@ using System.Threading.Tasks;
 
 namespace Validator_akimov
 {
-    // by ryzenvpn/akimov: хранит общий статус получения данных и корректности ФИО между формой, API и записью в Word.
+    /// <summary>
+    /// by ryzenvpn/akimov: хранит общий статус получения данных и проверки ФИО, чтобы Form1, GetFromAPI и ResultToWord использовали один результат.
+    /// </summary>
     public static class Results
     {
+        /// <summary>
+        /// by ryzenvpn/akimov: true, если ФИО успешно получено из API; false, если запрос завершился ошибкой или вернул пустое значение.
+        /// </summary>
         public static bool IsGet { get; set; }
+
+        /// <summary>
+        /// by ryzenvpn/akimov: true, если полученное ФИО прошло проверку регулярным выражением; false, если данные некорректны.
+        /// </summary>
         public static bool IsCorrect { get; set; }
     }
 }

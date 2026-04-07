@@ -11,13 +11,21 @@
 namespace Validator_akimov.Properties {
     
     
-    // by ryzenvpn/akimov: класс предоставляет доступ к настройкам приложения.
+    /// <summary>
+    /// by ryzenvpn/akimov: класс предоставляет доступ к настройкам приложения через сгенерированное свойство Default.
+    /// </summary>
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.Editors.SettingsDesigner.SettingsSingleFileGenerator", "17.14.0.0")]
     internal sealed partial class Settings : global::System.Configuration.ApplicationSettingsBase {
         
+        /// <summary>
+        /// by ryzenvpn/akimov: единственный общий экземпляр настроек приложения.
+        /// </summary>
         private static Settings defaultInstance = ((Settings)(global::System.Configuration.ApplicationSettingsBase.Synchronized(new Settings())));
         
+        /// <summary>
+        /// by ryzenvpn/akimov: возвращает общий экземпляр настроек, безопасный для использования в приложении.
+        /// </summary>
         public static Settings Default {
             get {
                 return defaultInstance;

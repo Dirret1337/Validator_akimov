@@ -12,9 +12,15 @@ using Validator_akimov;
 
 namespace Validator_akimov
 {
+    /// <summary>
+    /// by ryzenvpn/akimov: класс отвечает за получение данных из локального сервиса TransferSimulator.
+    /// </summary>
     public static class GetFromAPI
     {
-        // by ryzenvpn/akimov: запрашивает ФИО с локального API, обновляет статус получения и возвращает строку результата.
+        /// <summary>
+        /// by ryzenvpn/akimov: отправляет GET-запрос к API, читает поле value из JSON и обновляет флаги результата.
+        /// </summary>
+        /// <returns>ФИО из API или строка Error, если запрос не удалось выполнить.</returns>
         public static string APIResult()
         {
             try

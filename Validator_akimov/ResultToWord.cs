@@ -12,9 +12,14 @@ using Word = Microsoft.Office.Interop.Word;
 
 namespace Validator_akimov
 {
+    /// <summary>
+    /// by ryzenvpn/akimov: класс отвечает за перенос результатов проверки из приложения в Word-документ.
+    /// </summary>
     public static class ResultToWord
     {
-        // by ryzenvpn/akimov: открывает выбранный Word-документ и записывает результаты проверки в закладки Result1 и Result2.
+        /// <summary>
+        /// by ryzenvpn/akimov: открывает выбранный файл ТестКейс.docx, записывает статусы в закладки Result1 и Result2 и сохраняет документ.
+        /// </summary>
         public static void SaveResults()
         {
             using (var dlg = new OpenFileDialog())
@@ -32,15 +37,18 @@ namespace Validator_akimov
                     doc = app.Documents.Open(dlg.FileName);
                     app.Visible = false;
 
+                    // by ryzenvpn/akimov: text1 хранит итог получения данных, text2 хранит итог проверки корректности ФИО.
                     string text1 = Results.IsGet ? "Успешно" : "Не успешно";
                     string text2 = Results.IsCorrect ? "Успешно" : "Не успешно";
 
+                    // by ryzenvpn/akimov: закладки Result1 и Result2 указывают места в Word-документе, куда записываются результаты.
                     var bookmark1 = doc.Bookmarks["Result1"];
                     var bookmark2 = doc.Bookmarks["Result2"];
 
                     var range1 = bookmark1.Range;
                     var range2 = bookmark2.Range;
 
+                    // by ryzenvpn/akimov: стартовые позиции нужны, чтобы восстановить закладки после замены текста.
                     int start1 = range1.Start;
                     int start2 = range2.Start;
 
